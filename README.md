@@ -47,7 +47,7 @@
       <li><b>Hackathons:</b> I've done five so far, starting with HackSheffield10 and most recently DurHack 2026. A couple of my favourite builds are a fantasy stock market for NBA players and an AI assistant you can ring from any phone, even an old Nokia.</li>
       <li><b>Underwater robotics:</b> at Project Trident I completed the whole third-year ROS 2 and Gazebo robotics module as a first-year, and wrote a ROS 2 node to drive simulated AUV thrusters.</li>
       <li><b>Teaching:</b> as a maths tutor I taught 60+ students from Year 6 to GCSE, helping many finish 2–3 grades above their predicted levels.</li>
-      <li><b>Fun fact:</b> I type at 138 wpm, and I was vice-captain of my college cricket team.</li>
+      <li><b>Fun fact:</b> I can type at 130+ wpm, and I was vice-captain of my college cricket team.</li>
     </ul>
   </div>
 </div>
