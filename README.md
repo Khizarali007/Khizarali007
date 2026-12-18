@@ -43,7 +43,7 @@
     </p>
     <ul>
       <li><b>Rover software at Project MarsWorks:</b> on the Software & Control team, I built the rover's ROS 2 camera package, modelled the full Lunabotics rover in URDF for RViz and Gazebo from the team's CAD, and set up the repo's central test suite, ahead of UK Lunabotics 2027.</li>
-      <li><b>CS Lead, Sheffield MedTech Society:</b> I teach Python workshops to medical students, most of whom have never coded before, and I'm helping organise the society's hackathon.</li>
+      <li><b>CS Lead, Sheffield MedTech Society:</b> I'm currently running a Python coding workshop series that will take medical students from their first line of code to hackathon-ready, and I'm co-leading the society's upcoming hackathon.</li>
       <li><b>Hackathons:</b> I've done five so far, starting with HackSheffield10 and most recently DurHack 2026. A couple of my favourite builds are a fantasy stock market for NBA players and an AI assistant you can ring from any phone, even an old Nokia.</li>
       <li><b>Underwater robotics:</b> at Project Trident I completed the whole third-year ROS 2 and Gazebo robotics module as a first-year, and wrote a ROS 2 node to drive simulated AUV thrusters.</li>
       <li><b>Teaching:</b> as a maths tutor I taught 60+ students from Year 6 to GCSE, helping many finish 2–3 grades above their predicted levels.</li>
