@@ -20,8 +20,11 @@
   <a href="https://linkedin.com/in/khizaralii">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAxLjc3NCAyMy4yIDAgMjIuMjIyIDB6Ii8+PC9zdmc+&logoColor=white" />
   </a>
-  <a href="mailto:khizaralikhan28@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=khizaralikhan28@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://devpost.com/Khizarali007">
+    <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" />
   </a>
   <a href="https://monkeytype.com/profile/nightfuryy">
     <img src="https://img.shields.io/badge/Monkeytype-323437?style=for-the-badge&logo=monkeytype&logoColor=E2B714" />
@@ -40,8 +43,8 @@
     </p>
     <ul>
       <li><b>Rover software at Project MarsWorks:</b> on the Software & Control team, I built the rover's ROS 2 camera package, modelled the full Lunabotics rover in URDF for RViz and Gazebo from the team's CAD, and set up the repo's central test suite, ahead of UK Lunabotics 2027.</li>
-      <li><b>CS Lead, Sheffield MedTech Society:</b> I run a Python workshop series that takes medical students from their first line of code to hackathon-ready, and I'm co-leading the society's upcoming hackathon.</li>
-      <li><b>5 hackathons in just over a year:</b> from my first at HackSheffield10 to DurHack 2026, building everything from a fantasy stock exchange for NBA players to an AI assistant you can call from a 2005 Nokia.</li>
+      <li><b>CS Lead, Sheffield MedTech Society:</b> I teach Python workshops to medical students, most of whom have never coded before, and I'm helping organise the society's hackathon.</li>
+      <li><b>Hackathons:</b> I've done five so far, starting with HackSheffield10 and most recently DurHack 2026. A couple of my favourite builds are a fantasy stock market for NBA players and an AI assistant you can ring from any phone, even an old Nokia.</li>
       <li><b>Underwater robotics:</b> at Project Trident I completed the whole third-year ROS 2 and Gazebo robotics module as a first-year, and wrote a ROS 2 node to drive simulated AUV thrusters.</li>
       <li><b>Teaching:</b> as a maths tutor I taught 60+ students from Year 6 to GCSE, helping many finish 2–3 grades above their predicted levels.</li>
       <li><b>Fun fact:</b> I type at 138 wpm, and I was vice-captain of my college cricket team.</li>
